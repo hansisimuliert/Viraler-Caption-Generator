@@ -1,0 +1,5 @@
+{
+  "name": "Viraler Caption Generator",
+  "description": "Eine Anwendung zur Erstellung viraler Captions für Videoclips für verschiedene Social-Media-Plattformen mithilfe von KI-Analyse und strategischer Prompt-Generierung.",
+  "requestFramePermissions": []
+}
